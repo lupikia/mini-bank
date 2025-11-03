@@ -1,0 +1,466 @@
+/* ============================================================================
+   Dashboard Page Styles
+   ============================================================================ */
+
+.container {
+  min-height: 100vh;
+  background-color: #f5f5f5;
+}
+
+.header {
+  background-color: #2c3e50;
+  color: white;
+  padding: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.headerContent {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header h1 {
+  color: white;
+  font-size: 24px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.userInfo {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  color: white;
+}
+
+.logoutBtn {
+  background-color: #e74c3c;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s;
+  border: none;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.logoutBtn:hover {
+  background-color: #c0392b;
+  transform: translateY(-2px);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.logoutBtn:active {
+  transform: translateY(0);
+}
+
+.main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+.error {
+  color: #e74c3c;
+  background-color: #ffebee;
+  padding: 12px 16px;
+  border-radius: 4px;
+  margin-bottom: 30px;
+  border-left: 4px solid #e74c3c;
+  font-weight: 500;
+}
+
+.loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  color: #666;
+  font-size: 16px;
+}
+
+/* ============================================================================
+   Accounts Section
+   ============================================================================ */
+
+.accountsSection {
+  margin-bottom: 40px;
+}
+
+.accountsSection h2 {
+  color: #2c3e50;
+  margin-bottom: 20px;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.accountsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.accountCard {
+  background-color: white;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  padding: 30px;
+  text-align: center;
+  transition: all 0.2s;
+  cursor: pointer;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.accountCard:hover {
+  border-color: #3498db;
+  transform: translateY(-4px);
+  box-shadow: 0 4px 12px rgba(52, 152, 219, 0.15);
+}
+
+.currency {
+  color: #3498db;
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  letter-spacing: 0.5px;
+}
+
+.balance {
+  color: #2c3e50;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+/* ============================================================================
+   Actions Section
+   ============================================================================ */
+
+.actionsSection {
+  margin-bottom: 40px;
+}
+
+.actionsSection h2 {
+  color: #2c3e50;
+  margin-bottom: 20px;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.actionButtons {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 15px;
+}
+
+.actionBtn {
+  display: inline-block;
+  background-color: #3498db;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 4px;
+  text-align: center;
+  font-weight: 600;
+  transition: all 0.2s;
+  text-decoration: none;
+  font-size: 14px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.actionBtn:hover {
+  background-color: #2980b9;
+  transform: translateY(-2px);
+  box-shadow: 0 2px 6px rgba(52, 152, 219, 0.2);
+}
+
+.actionBtn:active {
+  transform: translateY(0);
+}
+
+/* ============================================================================
+   Transactions Section
+   ============================================================================ */
+
+.transactionsSection {
+  margin-bottom: 40px;
+}
+
+.transactionsSection h2 {
+  color: #2c3e50;
+  margin-bottom: 20px;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.noTransactions {
+  color: #666;
+  text-align: center;
+  padding: 30px 20px;
+  background-color: white;
+  border-radius: 4px;
+  border: 1px solid #ddd;
+}
+
+.transactionsList {
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.transactionItem {
+  display: grid;
+  grid-template-columns: 100px 1fr 150px;
+  gap: 20px;
+  padding: 15px 20px;
+  border-bottom: 1px solid #eee;
+  align-items: center;
+}
+
+.transactionItem:last-child {
+  border-bottom: none;
+}
+
+.txType {
+  color: #3498db;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 12px;
+  letter-spacing: 0.5px;
+}
+
+.txDescription {
+  color: #333;
+  font-size: 14px;
+}
+
+.txDate {
+  color: #666;
+  text-align: right;
+  font-size: 13px;
+}
+
+/* ============================================================================
+   Responsive Design
+   ============================================================================ */
+
+@media (max-width: 1024px) {
+  .main {
+    padding: 20px;
+  }
+
+  .accountsGrid {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+  }
+
+  .accountCard {
+    padding: 20px;
+  }
+
+  .balance {
+    font-size: 28px;
+  }
+
+  .actionButtons {
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 12px;
+  }
+
+  .actionBtn {
+    padding: 10px 16px;
+    font-size: 13px;
+  }
+
+  .transactionItem {
+    grid-template-columns: 80px 1fr 120px;
+    gap: 15px;
+    padding: 12px 15px;
+  }
+}
+
+@media (max-width: 768px) {
+  .headerContent {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+
+  .header h1 {
+    font-size: 20px;
+  }
+
+  .userInfo {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .main {
+    padding: 15px;
+  }
+
+  .accountsSection h2,
+  .actionsSection h2,
+  .transactionsSection h2 {
+    font-size: 18px;
+    margin-bottom: 15px;
+  }
+
+  .accountsGrid {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 12px;
+  }
+
+  .accountCard {
+    padding: 15px;
+  }
+
+  .currency {
+    font-size: 12px;
+    margin-bottom: 8px;
+  }
+
+  .balance {
+    font-size: 24px;
+  }
+
+  .actionButtons {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .actionBtn {
+    padding: 12px 16px;
+    font-size: 14px;
+  }
+
+  .transactionItem {
+    grid-template-columns: 1fr;
+    gap: 8px;
+    padding: 12px 15px;
+  }
+
+  .txType {
+    font-size: 11px;
+  }
+
+  .txDescription {
+    font-size: 13px;
+  }
+
+  .txDate {
+    text-align: left;
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .header {
+    padding: 15px;
+  }
+
+  .headerContent {
+    padding: 0 10px;
+  }
+
+  .header h1 {
+    font-size: 18px;
+  }
+
+  .userInfo {
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+  }
+
+  .userInfo span {
+    font-size: 13px;
+  }
+
+  .logoutBtn {
+    width: 100%;
+    padding: 10px 12px;
+    font-size: 13px;
+  }
+
+  .main {
+    padding: 10px;
+  }
+
+  .accountsSection,
+  .actionsSection,
+  .transactionsSection {
+    margin-bottom: 25px;
+  }
+
+  .accountsSection h2,
+  .actionsSection h2,
+  .transactionsSection h2 {
+    font-size: 16px;
+    margin-bottom: 12px;
+  }
+
+  .accountsGrid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .accountCard {
+    padding: 15px;
+  }
+
+  .currency {
+    font-size: 12px;
+    margin-bottom: 6px;
+  }
+
+  .balance {
+    font-size: 22px;
+  }
+
+  .actionButtons {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .actionBtn {
+    padding: 10px 12px;
+    font-size: 13px;
+  }
+
+  .noTransactions {
+    padding: 20px 15px;
+    font-size: 13px;
+  }
+
+  .transactionsList {
+    border-radius: 4px;
+  }
+
+  .transactionItem {
+    grid-template-columns: 1fr;
+    gap: 6px;
+    padding: 10px 12px;
+  }
+
+  .txType {
+    font-size: 11px;
+  }
+
+  .txDescription {
+    font-size: 13px;
+  }
+
+  .txDate {
+    font-size: 12px;
+  }
+}
